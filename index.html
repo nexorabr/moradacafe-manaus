@@ -1,0 +1,75 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Morada Café | Aleixo, Manaus</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--c:#2a1810;--a:#e0731d;--p:#e3c58b;--f:#3f5a2a;--cr:#fbf3e4;--m:20px}
+*{box-sizing:border-box;margin:0}html,body{overflow-x:clip}
+body{font:400 17px/1.55 Karla,sans-serif;background:var(--cr);color:var(--c)}
+img{display:block;max-width:100%;height:auto;width:100%}
+h1,h2,h3{font-family:'Bree Serif',serif;font-weight:400;line-height:1.08}
+section,footer{padding:72px var(--m)}
+.w{max-width:1100px;margin:0 auto}
+.lab{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--f);margin-bottom:14px}
+.dk .lab{color:var(--p)}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--a);color:#fff;font-weight:700;text-decoration:none;border:2px solid var(--c);box-shadow:4px 4px 0 var(--c)}
+.b:hover{background:#c4600f}
+.dk{background:var(--c);color:var(--cr)}.dk .b{border-color:var(--p);box-shadow:4px 4px 0 var(--p)}
+.topo{padding:0;background:var(--c);color:var(--cr)}
+.topo .pic0{aspect-ratio:4/3.4}.topo .pic0 img{height:100%;object-fit:cover}
+.topo .tx{padding:40px var(--m) 56px;border-top:8px solid var(--a)}
+.topo h1{font-size:clamp(46px,13vw,92px);margin:6px 0 18px}
+.topo p{max-width:34ch;margin-bottom:28px;color:var(--p)}
+.faixa{background:var(--p);padding:28px var(--m);text-align:center}
+.faixa b{font:400 44px 'Bree Serif';color:var(--c)}.faixa span{display:block;font-weight:600}
+h2{font-size:clamp(34px,9vw,58px);margin-bottom:34px}
+.cards{display:grid;gap:34px;grid-template-columns:minmax(0,1fr)}
+.card{background:#fff;border:2px solid var(--c);box-shadow:8px 8px 0 var(--a)}
+.card .pic{aspect-ratio:4/4.4}.card img{height:100%;object-fit:cover}
+.ct{padding:24px 22px 28px}.ct h3{font-size:30px;margin-bottom:10px}.ct p{margin-bottom:20px}
+.casa .pic{aspect-ratio:4/4.6}.casa img{height:100%;object-fit:cover;object-position:60% 50%}
+.casa .tx{padding-top:28px}.casa p{margin-bottom:12px;max-width:52ch}
+.frase{padding:90px var(--m);background:var(--f);color:var(--cr);text-align:center}
+.frase p{font:400 clamp(30px,8vw,56px)/1.18 'Bree Serif';max-width:20ch;margin:0 auto}
+.gal{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}.gal .pic{aspect-ratio:4/4.2}.gal img{height:100%;object-fit:cover}
+.dep{background:var(--p)}.dep blockquote{background:var(--cr);border:2px solid var(--c);padding:26px 22px;margin-bottom:22px}
+.dep blockquote p{font-size:19px}.dep cite{display:block;margin-top:14px;font-style:normal;font-weight:700}
+form{background:#3a2218;border:2px solid var(--p);padding:26px 20px}
+fieldset{border:0;padding:0;display:grid;gap:12px;margin-bottom:20px}legend{font:400 26px 'Bree Serif';margin-bottom:14px;color:var(--p)}
+form label:has(input[type=checkbox]){display:flex;align-items:center;padding:0 18px;border:2px solid var(--p);color:var(--cr);font-weight:600}
+form label:has(input[type=checkbox]:checked){background:var(--a);color:#fff;border-color:var(--a)}
+form label:has(:focus-visible){outline:3px solid #fff;outline-offset:2px}
+form>label{display:block;margin-bottom:8px;font-weight:600}
+input[type=text]{padding:0 14px;border:2px solid var(--p);background:var(--cr);color:var(--c);font-family:inherit;margin-bottom:18px}
+[data-msg]{background:var(--cr);color:var(--c);padding:16px;margin-bottom:20px;font-size:16px}
+.duv details{border-top:2px solid var(--c)}.duv details:last-child{border-bottom:2px solid var(--c)}
+.duv summary{font:400 22px 'Bree Serif';padding:14px 0}.duv details p{padding:0 0 20px;max-width:56ch}
+.hor ul{list-style:none;padding:0;border-top:1px solid var(--p)}.hor li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--p)}
+.hor address{font-style:normal;margin:26px 0 30px;color:var(--p)}
+footer{background:#1b0f09;color:var(--p);padding-top:30px;padding-bottom:calc(30px + 90px);text-align:center;font-size:14px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;transform:translateY(170%);transition:transform .3s}.fixo.on{transform:none}.fixo .b{width:100%}
+@media(min-width:900px){.topo{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);min-height:100vh;align-items:stretch}.topo .pic0{aspect-ratio:auto;order:2}.topo .tx{order:1;border-top:0;border-right:8px solid var(--a);display:flex;flex-direction:column;justify-content:center;padding:60px}
+.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.cards .card:last-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.fixo{display:none}.casa .w{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}}
+</style></head><body>
+<header class="topo"><div class="pic0"><img src="img/topo.jpg" alt="Prato com arroz, salada e suco na Morada Café" width="1200" height="800" data-abre="0"></div>
+<div class="tx"><p class="lab" data-abre="1" style="color:var(--p)">Cafeteria · Aleixo, Manaus</p><h1 data-abre="2">Morada Café</h1><p data-abre="3">Prato feito na louça de barro, cuscuz, suco e sanduíche. Dá pra pedir direto pelo WhatsApp.</p><div data-abre="4"><a data-btn class="b" href="https://wa.me/5592993538379?text=Oi%2C%20Morada%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></div></header>
+<div class="faixa"><b>4,5</b><span>nota no Google, de 1.752 avaliações</span></div>
+<section id="cardapio"><div class="w"><p class="lab">Da casa</p><h2>O que sai da cozinha</h2><div class="cards"><article class="card" data-entra="foto"><div class="pic"><img src="img/peixe.jpg" alt="Peixe grelhado" width="1200" height="900" loading="lazy"></div><div class="ct"><h3>Peixe grelhado</h3><p>Filé grelhado com rodelas de limão, batata, salada, arroz e molho verde.</p><a data-btn class="b" href="https://wa.me/5592993538379?text=Oi%2C%20Morada%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20peixe%20grelhado.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/prato.jpg" alt="Prato com arroz e salada" width="1200" height="900" loading="lazy"></div><div class="ct"><h3>Prato com arroz e salada</h3><p>Arroz, salada, batata palha e uma panelinha laranja, servidos no prato de barro.</p><a data-btn class="b" href="https://wa.me/5592993538379?text=Oi%2C%20Morada%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20prato%20com%20arroz%20e%20salada.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/cuscuz.jpg" alt="Cuscuz" width="1200" height="900" loading="lazy"></div><div class="ct"><h3>Cuscuz</h3><p>Cuscuz amarelo com cobertura desfiada e creme. Foi o destaque de uma avaliação no Google.</p><a data-btn class="b" href="https://wa.me/5592993538379?text=Oi%2C%20Morada%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20cuscuz.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/suco.jpg" alt="Suco" width="1200" height="900" loading="lazy"></div><div class="ct"><h3>Suco</h3><p>Suco gelado na taça, para acompanhar o prato ou o sanduíche.</p><a data-btn class="b" href="https://wa.me/5592993538379?text=Oi%2C%20Morada%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20suco.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/lanche.jpg" alt="Sanduíche" width="1200" height="900" loading="lazy"></div><div class="ct"><h3>Sanduíche</h3><p>Sanduíche de pão tostado, cortado ao meio e servido no prato.</p><a data-btn class="b" href="https://wa.me/5592993538379?text=Oi%2C%20Morada%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20sandu%C3%ADche.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div><p style="margin-top:30px">Valores e o que tem hoje: a gente passa na conversa.</p></div></section>
+<section class="dk casa"><div class="w"><div data-entra="foto"><div class="pic"><img src="img/salao.jpg" alt="Salão da Morada Café" loading="lazy" width="1200" height="800"></div></div><div class="tx"><p class="lab">A casa</p><h2>Salão climatizado e área ao ar livre</h2><p>Mesas de madeira, salão amplo e o letreiro da Morada Café na parede. Quem já foi conta que tem mesa dentro, com ar-condicionado, e do lado de fora.</p></div></div></section>
+<div class="frase"><p data-palavras>Mesa posta, prato de barro e suco gelado ao lado.</p></div>
+<section><div class="w"><p class="lab">Galeria</p><h2>Dos pratos da casa</h2><div class="gal"><div class="g1" data-entra="foto"><div class="pic"><img src="img/g1.jpg" alt="Prato da Morada Café" loading="lazy" width="1000" height="800"></div></div><div class="g2" data-entra="foto"><div class="pic"><img src="img/g2.jpg" alt="Prato da Morada Café" loading="lazy" width="1000" height="800"></div></div><div class="g3" data-entra="foto"><div class="pic"><img src="img/g3.jpg" alt="Prato da Morada Café" loading="lazy" width="1000" height="800"></div></div><div class="g4" data-entra="foto"><div class="pic"><img src="img/g4.jpg" alt="Prato da Morada Café" loading="lazy" width="1000" height="800"></div></div><div class="g5" data-entra="foto"><div class="pic"><img src="img/g5.jpg" alt="Prato da Morada Café" loading="lazy" width="1000" height="800"></div></div></div></div></section>
+<section class="dep"><div class="w"><p class="lab">Quem deu 5 estrelas</p><h2>O que dizem no Google</h2>
+<blockquote data-entra="sobe"><p>Ambiente super agradável, com área interna climatizada e também espaço ao ar livre. O atendimento foi rápido e muito atencioso, o que fez toda a diferença. O cardápio é bem variado, com várias opções saudáveis e fitness, ideal para quem busca refeições leves. Destaque especial para o cuscuz.</p><cite>Ary V., no Google</cite></blockquote>
+<blockquote data-entra="sobe"><p>Ambiente aconchegante, amplo e bonito, comida gostosa e de boa qualidade. Ótimo atendimento e gentileza. Amei</p><cite>Isabelle L., no Google</cite></blockquote></div></section>
+<section class="dk" id="pedido"><div class="w"><p class="lab">Peça aqui</p><h2>Monte o seu pedido</h2>
+<form data-pedido="5592993538379" data-oi="Oi, Morada Café! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?"><fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="peixe grelhado" checked>Peixe grelhado</label><label><input type="checkbox" value="prato com arroz e salada">Prato com arroz e salada</label><label><input type="checkbox" value="cuscuz">Cuscuz</label><label><input type="checkbox" value="suco">Suco</label><label><input type="checkbox" value="sanduíche">Sanduíche</label></fieldset><label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas"><p data-msg aria-live="polite">Oi, Morada Café! Vim pelo site e quero fazer um pedido.</p><a data-btn data-envia class="b" href="https://wa.me/5592993538379" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="w"><p class="lab">Dúvidas</p><h2>Antes de pedir</h2>
+<details><summary>Como faço o pedido?</summary><p>Monte o pedido aqui no site e envie no WhatsApp. A mensagem já vai pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, pelo WhatsApp.</p></details>
+<details><summary>Tem mesa em ambiente fechado?</summary><p>Sim. Tem área interna climatizada e espaço ao ar livre.</p></details>
+<details><summary>Dá para ir aí?</summary><p>Dá. A casa fica na Av. Via Láctea, 10, no Aleixo, em Manaus.</p></details>
+<details><summary>Faz entrega?</summary><p>Pergunte no WhatsApp.</p></details></div></section>
+<section class="dk hor"><div class="w"><p class="lab">Venha</p><h2>Horário e endereço</h2><ul><li><span>Segunda a sexta</span><b>06:30 – 20:00</b></li><li><span>Sábado e domingo</span><b>06:30 – 12:00 e 15:00 – 19:30</b></li></ul><address>Av. Via Láctea, 10 – Aleixo, Manaus – AM, 69060-085</address><a data-btn class="b" href="https://wa.me/5592993538379?text=Oi%2C%20Morada%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></section>
+<footer>Morada Café · Aleixo, Manaus</footer>
+<div class="fixo" id="fx"><a data-btn class="b" href="https://wa.me/5592993538379?text=Oi%2C%20Morada%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>addEventListener('scroll',()=>document.getElementById('fx').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
